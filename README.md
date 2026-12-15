@@ -41,10 +41,6 @@ Idéal pour réorganiser des photos numérisées, corriger un décalage d'horlog
 
 1. **Cloner le dépôt**
 
-   ```bash
-   git clone https://github.com
-   cd ChronoPhotos
-   ```
 
 2. **Ouvrir dans Xcode**
 
