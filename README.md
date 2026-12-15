@@ -94,3 +94,10 @@ Cliquez sur **OK**. Si vous avez refusé par erreur, vous pouvez réactiver l'ac
 ## 📄 Licence
 
 Ce projet est distribué sous licence MIT. Voir le fichier `LICENSE` pour plus d'informations.
+
+---
+
+## 🤝 Crédits
+
+Application conçue et développée avec l'assistance de **Gemini** (Google).
+
