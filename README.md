@@ -93,7 +93,7 @@ Cliquez sur **OK**. Si vous avez refusé par erreur, vous pouvez réactiver l'ac
 
 ## 📄 Licence
 
-Ce projet est distribué sous licence MIT. Voir le fichier `LICENSE` pour plus d'informations.
+Ce projet est distribué gratuitement sous licence MIT. Vous êtes libre de l'utiliser, le modifier et le partager.
 
 ---
 
